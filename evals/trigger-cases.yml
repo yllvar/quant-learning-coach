@@ -1,0 +1,9 @@
+should:
+  - "I'm a beginner coder new to markets. Where do I start learning quant?"
+  - "Quiz me on probability for interviews, one question at a time"
+  - "Give me a 30-day plan, one hour a day"
+  - "I finished stage 3. Quiz me on the checkpoint"
+should_not:
+  - "Explain the pairs-trading strategy with a numeric example"  # -> strategy-explainer
+  - "Run mock Jane Street interviews with me, timed"  # -> quant-interview-coach
+  - "Build a backtest for this idea with costs and hold-out"  # -> honest-backtest

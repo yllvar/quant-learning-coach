@@ -1,0 +1,10 @@
+{
+  "skill": "learning-coach",
+  "version": "0.1.0",
+  "components": {
+    "glossary": "b493d84e8d56c156",
+    "learning_map": "49afdc9630d91ce1",
+    "thirty_day_plan": "fe4031f352070909"
+  },
+  "source_commit": "none (unversioned clone)"
+}
